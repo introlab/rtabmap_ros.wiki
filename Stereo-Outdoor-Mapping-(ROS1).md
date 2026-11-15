@@ -202,4 +202,4 @@ You can run the bags with your odometry approach or with other community approac
 ```
 
 ---
-**Next tutorial**: [Stereo outdoor navigation](https://github.com/introlab/rtabmap_ros/wiki/Stereo-Outdoor-Navigation-(ROS1))
+**Next tutorial**: [Stereo Outdoor Navigation](https://github.com/introlab/rtabmap_ros/wiki/Stereo-Outdoor-Navigation-(ROS1))

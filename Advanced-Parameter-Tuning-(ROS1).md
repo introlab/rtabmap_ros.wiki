@@ -187,3 +187,6 @@ Increasing the `proj_max_ground_height` will make the algorithm ignore points th
 ```xml
 <param name="proj_min_cluster_size" value="20"/>
 ```
+
+---
+**Next tutorial**: [Wifi Signal Strength Mapping (User Data Usage)](https://github.com/introlab/rtabmap_ros/wiki/Wifi-Signal-Strength-Mapping-(User-Data-Usage)-(ROS1))

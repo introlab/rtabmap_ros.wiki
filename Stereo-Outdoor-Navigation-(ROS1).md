@@ -171,3 +171,6 @@ For the local costmap update, we feed it a point cloud with only the obstacles w
     </node>
 </group>
 ```
+
+---
+**Next tutorial**: [Setup RTAB-Map on Your Robot](https://github.com/introlab/rtabmap_ros/wiki/Setup-RTAB%E2%80%90Map-on-Your-Robot-(ROS1))

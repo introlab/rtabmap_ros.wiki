@@ -1,5 +1,26 @@
 **Description**: This tutorial shows multiple RTAB-Map configurations that can be used on your robot.
 
+**Contents**
+* [Introduction](#introduction)
+* [Bring-up your robot](#bring-up-your-robot)
+  * [Kinect + Odometry + 2D laser](#kinect--odometry--2d-laser)
+  * [Kinect + Odometry + Fake 2D laser from Kinect](#kinect--odometry--fake-2d-laser-from-kinect)
+  * [Kinect + 2D laser](#kinect--2d-laser)
+  * [2D laser only](#2d-laser-only)
+  * [2D laser + Wheel Odometry as guess](#2d-laser--wheel-odometry-as-guess)
+  * [Kinect + Odometry](#kinect--odometry)
+  * [Kinect](#kinect)
+  * [Stereo A](#stereo-a)
+  * [Stereo B](#stereo-b)
+* [Navigation](#navigation)
+* [Remote visualization](#remote-visualization)
+  * [rtabmap_viz](#rtabmap_viz)
+  * [rviz](#rviz)
+* [Remote visualization: bandwidth efficiency with RVIZ](#remote-visualization-bandwidth-efficiency-with-rviz)
+  * [rviz](#rviz-1)
+* [Remote mapping](#remote-mapping)
+* [Switching between Mapping and Localization](#switching-between-mapping-and-localization)
+
 ## Introduction
 
 The robot must be equipped at least with a Kinect-like sensor. I **recommend highly** to calibrate your Kinect-like sensor following [this guide](http://wiki.ros.org/openni_launch/Tutorials/IntrinsicCalibration). If you want to use a 2D laser, the Kinect's clouds must be aligned with the laser scans.

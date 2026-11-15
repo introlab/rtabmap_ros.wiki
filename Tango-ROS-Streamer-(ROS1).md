@@ -67,3 +67,6 @@ Please refer to [original Turtlebot tutorial](https://github.com/introlab/rtabma
 ```
 
 <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap_ros/images/Tango_ROS_Streamer/turtlebot_tango.png" alt="turtlebot_tango" width="800">
+
+---
+**Next tutorial**: [Advanced Parameter Tuning](https://github.com/introlab/rtabmap_ros/wiki/Advanced-Parameter-Tuning-(ROS1))

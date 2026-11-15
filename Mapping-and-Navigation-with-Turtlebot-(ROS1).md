@@ -55,4 +55,4 @@ Move the robot around until it can relocalize in the previous map, then the 2D m
 * If sometimes the robot is planning a straight path through an obstacle, it may be related to this [issue](https://github.com/ros-planning/navigation/issues/320). This can be fixed by using `rtabmap_costmap_plugins::StaticLayer` instead of `costmap_2d::StaticLayer` [here](https://github.com/turtlebot/turtlebot_apps/blob/indigo/turtlebot_navigation/param/global_costmap_params.yaml#L9).
 
 ---
-**Next tutorial**: [Stereo Outdoor Mapping](https://github.com/introlab/rtabmap_ros/wiki/Stereo-Outdoor-Mapping-(ROS1))
+**Next tutorial**: [Tango ROS Streamer](https://github.com/introlab/rtabmap_ros/wiki/Tango-ROS-Streamer-(ROS1))

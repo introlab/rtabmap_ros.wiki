@@ -241,4 +241,4 @@ With `stereo_sync` approach, we get 400 KiB/s as with `stereo_throttle` approach
 <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap_ros/images/RemoteMapping/networkusage_zed_stereo_throttle.png" alt="Network usage zed stereo_throttle" width="600">
 
 ---
-**Next tutorial**: [Setup RTAB-Map on your robot!](https://github.com/introlab/rtabmap_ros/wiki/Setup-RTAB%E2%80%90Map-on-Your-Robot-(ROS1))
+**Next tutorial**: [Stereo Outdoor Mapping](https://github.com/introlab/rtabmap_ros/wiki/Stereo-Outdoor-Mapping-(ROS1))
