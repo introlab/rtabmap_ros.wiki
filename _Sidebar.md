@@ -1,2 +1,2 @@
-ROS1 Tutorials
-   [RGB-D Handheld Mapping](https://wiki.ros.org/rtabmap_ros/Tutorials/HandHeldMapping)
+* ROS1 Tutorials
+  * [RGB-D Handheld Mapping](https://github.com/introlab/rtabmap_ros/wiki/RGB%E2%80%90D-Handheld-Mapping)
