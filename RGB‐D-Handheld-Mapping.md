@@ -1,0 +1,1 @@
+**Description**: This tutorial shows how to use [rtabmap_ros](https://github.com/introlab/rtabmap_ros/tree/master) out-of-the-box with a Kinect-like sensor in mapping mode or localization mode.
